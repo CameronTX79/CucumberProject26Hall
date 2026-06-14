@@ -14,9 +14,9 @@ public class DBUtils {
     public static void createConnection() {
         try {
             connection = DriverManager.getConnection(
-                    ConfigReader.getPropertyValue("db.url"),
-                    ConfigReader.getPropertyValue("db.username"),
-                    ConfigReader.getPropertyValue("db.password")
+                    ConfigReader.getProperty("db.url"),
+                    ConfigReader.getProperty("db.username"),
+                    ConfigReader.getProperty("db.password")
             );
         } catch (SQLException e) {
             e.printStackTrace();
